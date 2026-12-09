@@ -1,0 +1,8 @@
+kit/
+kit.tar.gz
+transcripts.tar.gz
+transcripts-finisher.tar.gz
+__pycache__/
+*.pyc
+/output/
+u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8-kit/
